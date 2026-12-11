@@ -21,4 +21,4 @@ One of my favourite engineering questions is what happens after someone closes a
 
 I work across React interfaces, Node.js and Express APIs, SQL databases and deployment. I’m especially interested in the moments when a system’s assumptions change. In [Dental Cloud](https://maheshshinde.dev/?project=dental-cloud), a synthetic clinic scenario explores what should happen to a pending edit when a staff member’s access is revoked.
 
-I welcome collaborations on full-stack products, multilingual learning tools and internal workflows. [Email me](mailto:shinde.mahi26@gmail.com).
+I welcome collaborations on full-stack products, multilingual learning tools and internal workflows. [Email me](mailto:hello@maheshshinde.dev).
